@@ -1,0 +1,57 @@
+#include<stdio.h>
+
+struct Hocsinh{
+	float toan;
+	float ly;
+	float hoa;
+	float diemtb;
+	const char* xep_loai;
+};
+
+
+float diemtb(float toan, float ly, float hoa){
+	return (toan + ly + hoa)/3;
+}
+
+
+const char* xeploai(float diemtb){
+	if (diemtb>=8.0)
+	return "Gioi";
+	
+	else if (diemtb>=6.5)
+	return "Kha";
+	
+	else if (diemtb>=5.0)
+	return "Trung binh";
+	
+	else 
+	return "Ngu";
+}
+
+
+int main(){
+	int sHS; // sHS: so hoc sinh
+    printf("So luong sinh vien la: ");
+    scanf("%d\n",&sHS);
+
+    struct Hocsinh danhsach[100];
+
+    for (int i=0; i<sHS;i++){
+        printf("STT: %d\n",i+1);
+        printf("Diem toan: ");
+        scanf("%f\n", &danhsach[i].toan);
+    
+        printf("Diem ly: ");
+        scanf("%f\n", &danhsach[i].ly);
+
+	    printf("Diem hoa: ");
+	    scanf("%f\n", &danhsach[i].hoa);	
+	    
+	    danhsach[i].diemtb = diemtb(danhsach[i].toan,danhsach[i].ly,danhsach[i].hoa);
+	    danhsach[i].xep_loai = xeploai(danhsach[i].diemtb);
+	}
+	
+	for(int i=0;i<sHS;i++){
+	printf("STT: %d|Diem toan:%f|Diem ly: %f|Diem hoa: %f|Diem TB: %f|Hoc luc: %s\n",i+1,danhsach[i].toan,danhsach[i].ly,danhsach[i].hoa,danhsach[i].diemtb,danhsach[i].xep_loai);
+    }
+}
