@@ -32,7 +32,7 @@ const char* xeploai(float diemtb){
 int main(){
 	int sHS; // sHS: so hoc sinh
     printf("So luong sinh vien la: ");
-    scanf("%d\n",&sHS);
+    scanf("%d",&sHS);
 
     struct Hocsinh danhsach[100];
 
