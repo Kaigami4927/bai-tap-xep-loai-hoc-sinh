@@ -39,13 +39,13 @@ int main(){
     for (int i=0; i<sHS;i++){
         printf("STT: %d\n",i+1);
         printf("Diem toan: ");
-        scanf("%f\n", &danhsach[i].toan);
+        scanf("%f", &danhsach[i].toan);
     
         printf("Diem ly: ");
-        scanf("%f\n", &danhsach[i].ly);
+        scanf("%f", &danhsach[i].ly);
 
 	    printf("Diem hoa: ");
-	    scanf("%f\n", &danhsach[i].hoa);	
+	    scanf("%f", &danhsach[i].hoa);	
 	    
 	    danhsach[i].diemtb = diemtb(danhsach[i].toan,danhsach[i].ly,danhsach[i].hoa);
 	    danhsach[i].xep_loai = xeploai(danhsach[i].diemtb);
@@ -55,3 +55,4 @@ int main(){
 	printf("STT: %d|Diem toan:%f|Diem ly: %f|Diem hoa: %f|Diem TB: %f|Hoc luc: %s\n",i+1,danhsach[i].toan,danhsach[i].ly,danhsach[i].hoa,danhsach[i].diemtb,danhsach[i].xep_loai);
     }
 }
+
